@@ -1,0 +1,13 @@
+{
+  "id": "PC-003056",
+  "title": "Counterfactual causal measure of dynamic facilitation and test of whether mobility propagation sets the relaxation barrier",
+  "statement": "In supercooled glass-forming liquids, localized particle rearrangements cluster in space and time and occur preferentially inside structurally compliant regions identifiable in isoconfigurational ensembles. Standard spatiotemporal correlation functions therefore conflate genuine dynamic facilitation—where an earlier rearrangement causally elevates the subsequent relaxation rate of nearby regions—with repeated rearrangements occurring independently inside domains already predisposed to relax by the initial structure. Two coupled problems remain open: (1) construct a quantitative observable that isolates the fraction of local relaxation events causally triggered by preceding nearby rearrangements relative to the counterfactual event rate expected from the same initial configuration in the absence of those prior events; and (2) determine whether mobility propagation is rate-limiting for the structural relaxation time tau(T) by devising an intervention (in atomistic dynamics or thermal elastoplastic models) that alters how mobility propagates while keeping the stationary distribution of local activation barriers invariant, testing whether the leading activation barrier of tau(T) changes or only dynamical heterogeneity correlations are modified.",
+  "sources": [
+    {
+      "venue": "Appl. Phys. Lett.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.36071",
+      "role": "posed"
+    }
+  ]
+}

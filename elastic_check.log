@@ -1,0 +1,7 @@
+compatibility grid 2 symbol error 3.3306690738754696e-16 range [0.35 2.25]
+compatibility grid 3 symbol error 4.649058915617843e-16 range [0.35 2.25]
+compatibility grid 4 symbol error 4.440892098500626e-16 range [0.35 2.25]
+degree, cases, smallest ratio to lower bound 1 36 15.334056416514816
+degree, cases, smallest ratio to lower bound 2 36 23.09708201821545
+degree, cases, smallest ratio to lower bound 3 36 26.42624199413886
+PASS
